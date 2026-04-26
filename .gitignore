@@ -22,3 +22,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# WireGuard — never commit private keys or client configs
+vpn/clients/
+vpn/keys/
